@@ -1,29 +1,4 @@
-# Byte-compiled / optimized / DLL files
-__pycache__/
-*.py[codz]
-*$py.class
-
-# Custom application files
-config.json
-now_bar_error.log
-.env
-
-# Environments
-.env
-.venv
-env/
-venv/
-ENV/
-
-# C extensions
-*.so
-
-# Distribution / packaging
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/# Compiled binaries & build artifacts
+# Compiled binaries & build artifacts
 *.exe
 *.obj
 *.o
@@ -41,15 +16,3 @@ config.json
 .vscode/
 Thumbs.db
 .DS_Store
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-share/python-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
-MANIFEST
