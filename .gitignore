@@ -23,7 +23,24 @@ build/
 develop-eggs/
 dist/
 downloads/
-eggs/
+eggs/# Compiled binaries & build artifacts
+*.exe
+*.obj
+*.o
+*.pdb
+*.lib
+*.exp
+*.ilk
+
+# Runtime user config & logs
+config.json
+*.log
+
+# IDE / OS
+.vs/
+.vscode/
+Thumbs.db
+.DS_Store
 .eggs/
 lib/
 lib64/
